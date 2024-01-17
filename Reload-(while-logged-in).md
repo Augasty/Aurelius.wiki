@@ -1,8 +1,5 @@
 Components that get triggered when users reload.
-* On reload => currentUser becomes null for a moment, and then it logs in.
-* The change in auth triggers  the <CloudBoardTriggers/> component, and then it fetches:
-  * The list of boards of the current user (and store it inside the redux boardSlice)
-  * The current board for the user (and stores it inside the ProjectContext)
-* After logging in, if the current board is present for the user, the <CloudTaskTriggers/> component fetches the list of tasks in the current board (and stores it inside the redux taskSlice). 
-It also fetches the isProjectManages property of the current board and stores it inside the ProjectContext.
-* When the taskSlice gets updated, <TaskList/> fetches all the tasks from that, and renders them using <TaskSummary/>.
+1. On reload => currentUser becomes null for a moment, and then it logs in.
+2. The change in auth triggers the <CloudBoardTriggers/> triggers a function fetchBoard to fetch the list of the board of that user, and updates them in redux boardSlice. We also fetch the user's currentboard and update the local currentboard variable.
+3. If the current board is a projectPlanner (property of the board  Changing the local currentboard triggers <CloudStoryTriggers/>, which fetches the stories of the current board and stores them in the redux storySlice.
+4. Changing the local currentboard also triggers <CloudTaskTriggers/>, which fetches the tasks of the current board and stores them in the redux taskSlice.
