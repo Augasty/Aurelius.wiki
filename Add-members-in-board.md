@@ -1,0 +1,1 @@
+1. In the `<AddMemberInBoard/>` component, the currentboard is added to to target users list of boards (if feasible), and if that user has no board, currentboard is set as the target user's currentboard too.
