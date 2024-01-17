@@ -1,5 +1,4 @@
-# Features
-
+## 
 **Current features:**
 
 1. Users can sign in/out using their Google account.
