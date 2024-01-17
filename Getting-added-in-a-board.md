@@ -1,0 +1,5 @@
+1. Whenever the current user's boards property gets updated (in this case someone else has added an entry in the current users boards property, and if the currentboard property was empty, added an entry there too), the `<CloudBoardTriggers/>` triggers a function fetchBoard to fetch the list of the board of that user, and updates them in redux boardSlice. We also fetch the user's currentboard and update the local currentboard variable.
+
+2. If the current board is a projectPlanner (property of the board  Changing the local currentboard triggers `<CloudStoryTriggers/>`, which fetches the stories of the current board and stores them in the redux storySlice.
+
+3. Changing the local currentboard also triggers `<CloudTaskTriggers/>`, which fetches the tasks of the current board and stores them in the redux taskSlice.
