@@ -1,0 +1,1 @@
+1. When we change the current board (using the <DropDown/> which is a part of the <Navbar/>), inside the <DropDown/>, the selected board is updated as the user's currentboard in firestore, and in the local currentboard variable (which is stored inside <ProjectContexts/>)
