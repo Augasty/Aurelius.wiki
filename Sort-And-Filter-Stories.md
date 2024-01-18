@@ -1,0 +1,1 @@
+1. Inside `<StoryList/>` there are filters and sorting buttons, which calls `formatStoryArray.js` to filter and sort stories when needed.
