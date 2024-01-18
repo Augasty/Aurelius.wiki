@@ -15,3 +15,7 @@
 8. [Create Task (And Other User Creating Task In Your Current Board)](https://github.com/Augasty/Aurelius/wiki/Create-Task-(And-Other-User-Creating-Task-In-Your-Current-Board))
 
 9. [View Tasks (And Sort Or Filter Them)](https://github.com/Augasty/Aurelius/wiki/View-Tasks-(And-Sort-Or-Filter-Them))
+
+10. [Edit Task (Or View Task Detail)] (https://github.com/Augasty/Aurelius/wiki/Edit-Task-(Or-View-Task-Detail))
+
+11. [Send And Receive Texts](https://github.com/Augasty/Aurelius/wiki/Send-And-Receive-Texts)
