@@ -7,3 +7,5 @@
 4. Then each of the task is displayed inside the `<TaskContainerStory/>` by passing each task's data inside `<TaskSummary/>` and rendering them.
 
 5. If you click on the `Expand` button, the `<TaskList/>` gets opened, in which we fetch all the tasks of this board, and and filter the tasks that are from the story and display them. We can sort and filter the tasks here also.
+
+6.  Inside `<StoryList/>` there are filters and sorting buttons, which calls `formatStoryArray.js` to filter and sort stories when needed.
