@@ -16,6 +16,6 @@
 
 9. [View Tasks (And Sort Or Filter Them)](https://github.com/Augasty/Aurelius/wiki/View-Tasks-(And-Sort-Or-Filter-Them))
 
-10. [Edit Task (Or View Task Detail)] (https://github.com/Augasty/Aurelius/wiki/Edit-Task-(Or-View-Task-Detail))
+10. [Edit Task (Or View Task Detail)](https://github.com/Augasty/Aurelius/wiki/Edit-Task-(Or-View-Task-Detail))
 
 11. [Send And Receive Texts](https://github.com/Augasty/Aurelius/wiki/Send-And-Receive-Texts)
