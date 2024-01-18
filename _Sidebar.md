@@ -12,8 +12,6 @@
 
 7. [View Stories](https://github.com/Augasty/Aurelius/wiki/View-Stories)
 
-8. [Sort And Filter Stories](https://github.com/Augasty/Aurelius/wiki/Sort-And-Filter-Stories)
-
 8. [Create Task (And Other User Creating Task In Your Current Board)](https://github.com/Augasty/Aurelius/wiki/Create-Task-(And-Other-User-Creating-Task-In-Your-Current-Board))
 
 9. [View Tasks (And Sort Or Filter Them)](https://github.com/Augasty/Aurelius/wiki/View-Tasks-(And-Sort-Or-Filter-Them))
