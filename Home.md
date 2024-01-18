@@ -1,1 +1,1 @@
-Welcome to the Aurelius wiki!
+Welcome to the technical documentation of Aurelius.
