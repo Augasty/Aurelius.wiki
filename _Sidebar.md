@@ -19,3 +19,6 @@
 10. [Edit Task (Or View Task Detail)](https://github.com/Augasty/Aurelius/wiki/Edit-Task-(Or-View-Task-Detail))
 
 11. [Send And Receive Texts](https://github.com/Augasty/Aurelius/wiki/Send-And-Receive-Texts)
+
+
+You can also see the old (and deprecated) documentation by clicking [this link.](https://old-doc-deprecated.netlify.app/)
