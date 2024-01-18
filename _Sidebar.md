@@ -7,3 +7,9 @@
 4. [Add Member In A Board](https://github.com/Augasty/Aurelius/wiki/Add-Member-In-A-Board)
 
 5. [Getting Added In A Board](https://github.com/Augasty/Aurelius/wiki/Getting-Added-In-A-Board)
+
+6. [Create Stories (And Other User Creating Story In Your Current Board)](https://github.com/Augasty/Aurelius/wiki/Create-Stories-(And-Other-User-Creating--Story-In-Your-Current-Board))
+
+7. [View Stories](https://github.com/Augasty/Aurelius/wiki/View-Stories)
+
+8. [Sort And Filter Stories](https://github.com/Augasty/Aurelius/wiki/Sort-And-Filter-Stories)
