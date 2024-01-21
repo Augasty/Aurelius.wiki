@@ -1,4 +1,4 @@
-1. User login => Using the button inside `<SignedOutNavbar/>`, which triggers the function in singInWithGoogle.js. After login, the navbar element is `<Navbar/>` (this component change occurs in <Routing/>).
+1. User login => Using the button inside `<SignedOutNavbar/>`, which triggers the function in `SignInWithGoogle.js`. After login, the navbar element is `<Navbar/>` (this component change occurs in <Routing/>).
 
 2. On reload => currentUser becomes null for a moment, and then it logs in.
 
