@@ -22,5 +22,7 @@ Welcome to the system architecture and data flow description of Aurelius.
 
 11. [Send And Receive Texts](https://github.com/Augasty/Aurelius/wiki/Send-And-Receive-Texts)
 
+12. [Change Theme](https://github.com/Augasty/Aurelius/wiki/Change-Theme)
+
 
 You can also see the old (and deprecated) documentation by clicking [this link.](https://old-doc-deprecated.netlify.app/)
