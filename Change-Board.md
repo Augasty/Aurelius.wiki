@@ -6,4 +6,4 @@
 
 4. If the current board is a projectPlanner (property of the board), Changing the local currentboard triggers `<CloudStoryTriggers/>`, which fetches the stories of the current board and stores them in the redux storySlice.
 
-5. Changing the local currentboard also triggers `<CloudTaskTriggers/>`, which fetches the tasks of the current board and stores them in the redux taskSlice.
+5. Changing the local currentboard also triggers `<CloudTaskTriggers/>`, which fetches the tasks of the current board and stores them in the redux taskSlice. Here we also fetch whether the currentboard is projectPlanner or not.
