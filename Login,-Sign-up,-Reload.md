@@ -1,5 +1,6 @@
 1. User login => Using the button inside `<SignedOutNavbar/>`, which triggers the function in `SignInWithGoogle.js`. After login, the navbar element is `<Navbar/>` (this component change occurs in `<Routing/>`).
-Inside `SignInWithGoogle.js`, if the user is signing up, the users name is passed to firestore in that users collection as doc(with a `notificationList` subcollection).
+
+   Inside `SignInWithGoogle.js`, if the user is signing up, the users name is passed to firestore in that users collection as doc(with a `notificationList` subcollection).
 
 2. On reload => currentUser becomes null for a moment, and then it logs in.
 
