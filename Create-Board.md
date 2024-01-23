@@ -1,4 +1,4 @@
-1. On clicking  the "Create Task Tracker" or "Create Project Planner" button: The `<CreateBoard/>` component passes the board name to firestore(with a dummy chatList, taskList and (if required) a storyList subcollection), inside the board collection, and current user's boards property. 
+1. On clicking  the "Create Task Tracker" or "Create Project Planner" button: The `<CreateBoard/>` component passes the board name to firestore(with a chatList, taskList and (if required) a storyList subcollection), inside the board collection, and current user's boards property. 
 
     It also sets the created board as the user's currentboard in firestore.
     If the chat box is visible (isRightPanelVisible = true), it is closed.
