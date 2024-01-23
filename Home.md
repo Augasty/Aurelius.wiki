@@ -1,3 +1,5 @@
+#### Todo => The notification system affects `<TaskChange/>`, `<CreateTask/>` and `<AddMemberInBoard/>`. Need to update the scenarios where they are used, along with a new scenario for accepting and removing notifications. 
+
 Welcome to the system architecture and data flow description of Aurelius.
 
 1. [Login, Sign up, Reload](https://github.com/Augasty/Aurelius/wiki/Login,-Sign-up,-Reload)
